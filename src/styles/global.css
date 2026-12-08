@@ -1,0 +1,146 @@
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+  font-family: var(--fetra-font-sans);
+  color: var(--fetra-text-primary);
+  background: var(--fetra-bg-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--fetra-blue);
+  outline-offset: 2px;
+}
+
+/* Responsive App Shell for Authenticated Portals & Assessment */
+.fetra-app-shell {
+  min-height: 100dvh;
+  background: linear-gradient(180deg, #eff0fa 0%, #f8f9ff 35%, #fafaff 100%);
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+.fetra-container {
+  width: 100%;
+  max-width: var(--fetra-container-max-w);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+@media (min-width: 768px) {
+  .fetra-container {
+    padding: 0 28px;
+  }
+}
+
+/* Gradient Text Utility */
+.fetra-gradient-text {
+  background: var(--fetra-gradient-cta);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Primary Pill CTA Button */
+.fetra-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--fetra-gradient-cta);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: var(--fetra-radius-pill);
+  padding: 14px 28px;
+  box-shadow: var(--fetra-shadow-cta);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.fetra-btn-primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+}
+
+.fetra-btn-primary:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.fetra-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #ffffff;
+  color: var(--fetra-navy);
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: var(--fetra-radius-pill);
+  border: 1.5px solid var(--fetra-border-input);
+  padding: 11px 20px;
+  box-shadow: var(--fetra-shadow-sm);
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.fetra-btn-secondary:hover {
+  background: var(--fetra-surface-muted);
+  border-color: var(--fetra-blue);
+}
+
+/* Glass Card */
+.fetra-card {
+  background: var(--fetra-surface-glass);
+  border: 1px solid var(--fetra-border);
+  border-radius: var(--fetra-radius-card-lg);
+  box-shadow: var(--fetra-shadow-card);
+}
+
+@keyframes fetra-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.fetra-spin {
+  animation: fetra-spin 1.15s linear infinite;
+}

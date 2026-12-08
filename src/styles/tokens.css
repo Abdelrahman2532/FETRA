@@ -1,0 +1,88 @@
+/* ==========================================================================
+   FETRA (فِطرة) Design System Tokens
+   Extracted directly from the Figma Design ("FETRA – Start Screen")
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --fetra-orange: #f97416;
+  --fetra-orange-alt: #f97316;
+  --fetra-amber: #f5991a;
+  --fetra-green: #10b981;
+  --fetra-green-alt: #10b974;
+  --fetra-navy: #22306b;
+  --fetra-navy-dark: #151938;
+  --fetra-navy-deep: #042b6b;
+  --fetra-blue: #3c5cc9;
+  --fetra-blue-bright: #023ec6;
+  --fetra-blue-ink: #001b8a;
+
+  /* Gradients */
+  --fetra-gradient-cta: linear-gradient(90deg, #f97416 0%, #f5991a 50%, #10b981 100%);
+  --fetra-gradient-login-btn: linear-gradient(90deg, #f97416 0%, #f5991a 50%, #10b974 100%);
+  --fetra-gradient-splash-bg: linear-gradient(180deg, #e5e5f6 0%, #eff0fa 45%, #ffffff 100%);
+  --fetra-gradient-login-bg: linear-gradient(180deg, #e0e5f6 0%, #eceffa 50%, #fafaff 100%);
+  --fetra-gradient-signup-card: linear-gradient(90deg, rgba(254, 230, 219, 0.7) 43.75%, rgba(219, 220, 247, 0.7) 100%);
+  --fetra-gradient-soft-surface: linear-gradient(135deg, #f8f9ff 0%, #fdf5f3 100%);
+
+  /* Neutrals & Surfaces */
+  --fetra-bg-base: #f5f3f7;
+  --fetra-surface: #ffffff;
+  --fetra-surface-glass: rgba(255, 255, 255, 0.95);
+  --fetra-surface-muted: #f8f9ff;
+  --fetra-surface-input: #f6f7fb;
+  --fetra-surface-tabs: #eff0f6;
+  --fetra-surface-warm: #fdf5f3;
+  --fetra-surface-warm-alt: #fcf3f1;
+
+  /* Text Colors */
+  --fetra-text-primary: #1a1a2e;
+  --fetra-text-heading: #151938;
+  --fetra-text-secondary: #3d3e42;
+  --fetra-text-body: #374151;
+  --fetra-text-muted: #6b7380;
+  --fetra-text-subtle: #9392ae;
+  --fetra-text-placeholder: #9da2ae;
+  --fetra-text-navy: #0f2d63;
+  --fetra-text-dark-card: #2e3347;
+
+  /* Borders */
+  --fetra-border: #e5e7eb;
+  --fetra-border-input: #e0e2ea;
+  --fetra-border-divider: #d0d1d7;
+
+  /* Shadows */
+  --fetra-shadow-card: 0px 4px 24px rgba(71, 92, 201, 0.1);
+  --fetra-shadow-sheet: 0px -4px 20px rgba(0, 0, 0, 0.08);
+  --fetra-shadow-feature: 0px 2px 8px rgba(71, 92, 201, 0.06);
+  --fetra-shadow-cta: 0px 8px 24px rgba(249, 116, 22, 0.38);
+  --fetra-shadow-login-cta: 0px 4px 16px rgba(249, 116, 22, 0.35);
+  --fetra-shadow-tab: 0px 4px 10px rgba(34, 48, 107, 0.3);
+  --fetra-shadow-sm: 0px 2px 8px rgba(0, 0, 0, 0.05);
+
+  /* Radii */
+  --fetra-radius-device: 44px;
+  --fetra-radius-sheet: 32px;
+  --fetra-radius-pill: 28px;
+  --fetra-radius-card-lg: 24px;
+  --fetra-radius-card-md: 20px;
+  --fetra-radius-card: 16px;
+  --fetra-radius-input: 14px;
+  --fetra-radius-sm: 8px;
+  --fetra-radius-checkbox: 4px;
+
+  /* Typography */
+  --fetra-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --fetra-font-arabic: 'Cairo', 'Inter', sans-serif;
+  --fetra-font-playful: 'Irish Grover', 'Inter', cursive;
+
+  /* Role Accent Colors */
+  --role-student: #f97416;
+  --role-parent: #3c5cc9;
+  --role-teacher: #10b981;
+  --role-school: #22306b;
+
+  /* Spacing & Layout */
+  --fetra-mobile-max-w: 430px;
+  --fetra-container-max-w: 1240px;
+}
